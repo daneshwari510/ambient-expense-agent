@@ -1,0 +1,7 @@
+{
+  "venvPath": "/Users/dani/Desktop/Codebase/Google 5 day Agentic AI/Day4Projects/CodeLab1/ambient-expense-agent",
+  "venv": ".venv",
+  "extraPaths": [
+    ".venv/lib/python3.13/site-packages"
+  ]
+}
